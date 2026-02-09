@@ -1,0 +1,31 @@
+{
+  "cli": {
+    "version": ">= 7.0.0"
+  },
+  "build": {
+    "development": {
+      "developmentClient": true,
+      "distribution": "internal"
+    },
+    "preview": {
+      "distribution": "internal",
+      "ios": {
+        "simulator": true
+      }
+    },
+    "production": {
+      "ios": {
+        "resourceClass": "m-medium"
+      }
+    }
+  },
+  "submit": {
+    "production": {
+      "ios": {
+        "appleId": "APPLE_ID_BURAYA_YAZIN",
+        "ascAppId": "APP_STORE_CONNECT_APP_ID_BURAYA_YAZIN",
+        "appleTeamId": "APPLE_TEAM_ID_BURAYA_YAZIN"
+      }
+    }
+  }
+} 

@@ -1,29 +1,52 @@
 {
   "expo": {
-    "name": "gradient-wallpaper-app",
-    "slug": "gradient-wallpaper-app",
+    "name": "GradiWall",
+    "slug": "gradiwall",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/icon.png",
+    "icon": "./assets/GradiWall_1024x1024.png",
     "userInterfaceStyle": "light",
     "newArchEnabled": true,
     "splash": {
-      "image": "./assets/splash-icon.png",
+      "image": "./assets/GradiWall_1024x1024.png",
       "resizeMode": "contain",
-      "backgroundColor": "#ffffff"
+      "backgroundColor": "#3F005F"
     },
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "usesAppleSignIn": true,
+      "bundleIdentifier": "com.anonymous.gradiwall",
+      "buildNumber": "1",
+      "infoPlist": {
+        "NSPhotoLibraryUsageDescription": "Bu uygulama duvar kağıtlarınızı kaydetmek için fotoğraf kitaplığına erişim gerektirir.",
+        "NSCameraUsageDescription": "Bu uygulama duvar kağıtlarınızı paylaşmak için kameraya erişim gerektirir.",
+        "CFBundleDisplayName": "GradiWall",
+        "CFBundleName": "GradiWall"
+      }
     },
     "android": {
       "adaptiveIcon": {
-        "foregroundImage": "./assets/adaptive-icon.png",
-        "backgroundColor": "#ffffff"
+        "foregroundImage": "./assets/GradiWall_1024x1024.png",
+        "backgroundColor": "#3F005F"
       },
-      "edgeToEdgeEnabled": true
+      "edgeToEdgeEnabled": true,
+      "package": "com.anonymous.gradiwall",
+      "versionCode": 1,
+      "permissions": [
+        "WRITE_EXTERNAL_STORAGE",
+        "READ_EXTERNAL_STORAGE"
+      ]
     },
     "web": {
       "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-notifications"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "2d30afb5-9660-49a1-a8e6-520e0dfc9c6f"
+      }
     }
   }
 }
