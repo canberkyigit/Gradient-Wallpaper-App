@@ -1,56 +1,50 @@
-# GradiWall - Gradient Duvar Kağıdı Uygulaması
+# Gradient-Wallpaper-App
 
-## App Store Yayınlama Adımları
+A gradient wallpaper app creator for mobile environments. Build and customize gradient wallpapers, save to your device, and (optional) in-app purchases via Adapty.
 
-### 1. Expo Hesabı
-- https://expo.dev adresinden hesap oluşturun
-- Terminal'de `eas login` komutu ile giriş yapın
+## Features
 
-### 2. Apple Developer Program
-- https://developer.apple.com adresinden $99/yıl ödeme ile kayıt olun
-- App Store Connect'te uygulama oluşturun
+- Create and customize gradient wallpapers
+- Save wallpapers to device (media library)
+- Optional in-app purchases (Adapty)
+- iOS and Android support
 
-### 3. App Store Connect Bilgileri
-- Bundle ID: `com.anonymous.gradiwall`
-- App Name: GradiWall
-- Category: Utilities
+## Tech Stack
 
-### 4. Gerekli Ekran Görüntüleri
-- iPhone 6.7" (1290 x 2796)
-- iPhone 6.5" (1242 x 2688)
-- iPhone 5.5" (1242 x 2208)
-- iPad Pro 12.9" (2048 x 2732)
-- iPad Pro 11" (1668 x 2388)
+- **React Native** with **Expo**
+- **expo-linear-gradient**, **react-native-svg**
+- **expo-media-library** for saving
+- **react-native-adapty** for subscriptions (see `ADAPTY_SETUP.md`)
+- **EAS Build** for iOS/Android
 
-### 5. App Store Metadata
-- App Açıklaması
-- Anahtar Kelimeler
-- Kategori
-- Yaş Sınırı
-- Fiyatlandırma
+## Setup
 
-### 6. Build ve Submit
 ```bash
-# Production build oluştur
-eas build --platform ios --profile production
-
-# App Store'a gönder
-eas submit --platform ios --profile production
+git clone https://github.com/canberkyigit/Gradient-Wallpaper-App.git
+cd Gradient-Wallpaper-App
+npm install
+npm start
 ```
 
-### 7. App Store Review
-- Apple'ın inceleme süreci 1-7 gün sürer
-- Gerekirse düzeltmeler yapıp tekrar gönderin
+- **iOS:** `npm run ios` or use Expo Go
+- **Android:** `npm run android` or use Expo Go
 
-## Geliştirme Komutları
+For App Store / Play Store builds, see `ADAPTY_SETUP.md` and `APP_STORE_SCREENSHOTS.md`. Use EAS:
 
 ```bash
-# Geliştirme sunucusunu başlat
-npm start
+eas build --platform ios --profile production
+eas build --platform android --profile production
+```
 
-# iOS simülatörde çalıştır
-npm run ios
+## Scripts
 
-# Android emülatörde çalıştır
-npm run android
-``` 
+| Command           | Description              |
+| ----------------- | ------------------------ |
+| `npm start`       | Start Expo dev server    |
+| `npm run ios`     | Run on iOS              |
+| `npm run android` | Run on Android          |
+| `npm run web`     | Run in web browser      |
+
+## License
+
+Private project.
